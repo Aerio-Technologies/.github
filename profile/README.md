@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="PASTE_YOUR_RAW_LOGO_URL_HERE" alt="Aerio-Technologies Logo" width="180" />
+  <img src="https://raw.githubusercontent.com/Aerio-Technologies/.github/main/profile/aerio-logo.png" alt="Aerio-Technologies Logo" width="180" />
 
   # Aerio-Technologies
 
