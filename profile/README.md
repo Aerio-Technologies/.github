@@ -1,13 +1,17 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Aerio-Technologies/.github/main/profile/aerio-logo.png" alt="Aerio-Technologies Logo" width="180" />
 
-  # Aerio-Technologies
+  <h1>Aerio-Technologies</h1>
 
-  **Building fast, scalable, and modern technology for what comes next.**
+  <p><strong>Building fast, scalable, and modern technology for what comes next.</strong></p>
 
-  [https://img.shields.io/badge/Stage-Early--Stage%20Startup-0B3D91?style=for-the-badge]
-  [https://img.shields.io/badge/Status-Actively%20Building-00A8E8?style=for-the-badge]
-  [[https://img.shields.io/badge/GitHub-Aerio--Technologies-0A2540?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Aerio-Technologies)
+  <p>
+    <img src="https://img.shields.io/badge/Stage-Early--Stage%20Startup-0B3D91?style=for-the-badge" alt="Early-Stage Startup" />
+    <img src="https://img.shields.io/badge/Status-Actively%20Building-00A8E8?style=for-the-badge" alt="Actively Building" />
+    <a href="https://github.com/Aerio-Technologies">
+      <img src="https://img.shields.io/badge/GitHub-Aerio--Technologies-0A2540?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Org" />
+    </a>
+  </p>
 </div>
 
 ## About Aerio-Technologies
